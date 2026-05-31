@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sp_1",
+    "roadName": "Fifth Avenue Resurfacing",
+    "allocatedBudget": 1850000,
+    "spentAmount": 1200000,
+    "contractor": "Apex Construction Group",
+    "deadline": "2026-08-30",
+    "completionPercent": 65
+  },
+  {
+    "id": "sp_2",
+    "roadName": "Brooklyn Bridge Deck Rehabilitation",
+    "allocatedBudget": 14500000,
+    "spentAmount": 14500000,
+    "contractor": "Northeast Infrastructure Inc",
+    "deadline": "2026-04-15",
+    "completionPercent": 100
+  },
+  {
+    "id": "sp_3",
+    "roadName": "Fulton Street Light Rehabilitation",
+    "allocatedBudget": 840000,
+    "spentAmount": 790000,
+    "contractor": "Beacon Engineering",
+    "deadline": "2026-06-25",
+    "completionPercent": 95
+  },
+  {
+    "id": "sp_4",
+    "roadName": "Gowanus Highway Expressway Drainage Repair",
+    "allocatedBudget": 3200000,
+    "spentAmount": 850000,
+    "contractor": "Manhattan Civil Contractors",
+    "deadline": "2027-02-10",
+    "completionPercent": 26
+  },
+  {
+    "id": "sp_5",
+    "roadName": "Lexington Ave Pedestrian Upgrades",
+    "allocatedBudget": 1200000,
+    "spentAmount": 1150000,
+    "contractor": "Beacon Engineering",
+    "deadline": "2026-05-15",
+    "completionPercent": 100
+  }
+]

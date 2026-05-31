@@ -1,0 +1,100 @@
+[
+  {
+    "id": "iss_1",
+    "title": "Severe pothole causing wheel damage",
+    "description": "A massive, deep pothole has emerged on the mid-right lane. Multiple cars have pulled over with flat tires over the last 48 hours. Extremely hazardous during rainy pavement conditions.",
+    "image": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&q=80&w=400",
+    "latitude": 40.748817,
+    "longitude": -73.985428,
+    "severity": "critical",
+    "category": "Pothole",
+    "status": "Repair In Progress",
+    "createdBy": "Jane Doe (Citizen)",
+    "createdById": "u_1",
+    "createdAt": "2026-05-28T09:15:00Z",
+    "upvotes": 24,
+    "district": "Manhattan",
+    "roadName": "Fifth Avenue",
+    "upvotedBy": ["u_1"],
+    "assignedTo": "Rapid Repair Squad Alpha",
+    "estimatedCompletionDate": "2026-06-05",
+    "timeline": [
+      { "status": "Submitted", "timestamp": "2026-05-28T09:15:00Z", "note": "Issue reported via RoadWatch iOS App." },
+      { "status": "Under Review", "timestamp": "2026-05-28T14:30:00Z", "note": "Assigned to Manhattan Civil Department." },
+      { "status": "Repair In Progress", "timestamp": "2026-05-29T08:00:00Z", "note": "Asphalt patch truck dispatched." }
+    ]
+  },
+  {
+    "id": "iss_2",
+    "title": "Broken streetlight near crosswalk",
+    "description": "The double head streetlight on Fulton Street is completely dark. Pedestrians crossing at night are barely visible to vehicles turning from Elm. Needs immediate bulb replacement.",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=400",
+    "latitude": 40.7061,
+    "longitude": -73.9969,
+    "severity": "low",
+    "category": "Broken streetlight",
+    "status": "Completed",
+    "createdBy": "Jane Doe (Citizen)",
+    "createdById": "u_1",
+    "createdAt": "2026-05-26T21:40:00Z",
+    "upvotes": 8,
+    "district": "Brooklyn",
+    "roadName": "Fulton Street",
+    "upvotedBy": [],
+    "assignedTo": "GridVolt Electrical",
+    "estimatedCompletionDate": "2026-05-30",
+    "timeline": [
+      { "status": "Submitted", "timestamp": "2026-05-26T21:40:00Z", "note": "Reported." },
+      { "status": "Under Review", "timestamp": "2026-05-27T09:00:00Z", "note": "Reviewed and scheduled." },
+      { "status": "Repair In Progress", "timestamp": "2026-05-29T20:00:00Z", "note": "Technician on site." },
+      { "status": "Completed", "timestamp": "2026-05-30T15:30:00Z", "note": "LED lamp fixture fully replaced and tested." }
+    ]
+  },
+  {
+    "id": "iss_3",
+    "title": "Severe waterlogging on highway block",
+    "description": "Heavy rain on Thursday resulted in deep pooling water that blocks two lane access on Gowanus Highway. Drainage appears completely clogged with debris.",
+    "image": "https://images.unsplash.com/photo-1494253109108-2e30c049369b?auto=format&fit=crop&q=80&w=400",
+    "latitude": 40.6620,
+    "longitude": -74.0090,
+    "severity": "medium",
+    "category": "Waterlogging",
+    "status": "Under Review",
+    "createdBy": "Jane Doe (Citizen)",
+    "createdById": "u_1",
+    "createdAt": "2026-05-30T10:00:00Z",
+    "upvotes": 15,
+    "district": "Brooklyn",
+    "roadName": "Gowanus Expressway",
+    "upvotedBy": [],
+    "assignedTo": "Water Services Bureau",
+    "estimatedCompletionDate": "2026-06-10",
+    "timeline": [
+      { "status": "Submitted", "timestamp": "2026-05-30T10:00:00Z", "note": "Reported with photo verification." },
+      { "status": "Under Review", "timestamp": "2026-05-31T08:00:00Z", "note": "Sewer inspectors scheduled to review drainage." }
+    ]
+  },
+  {
+    "id": "iss_4",
+    "title": "Subsurface concrete cracks",
+    "description": "Large, expanding structural split across Broadway asphalt layer. It is growing and will quickly turn into multi-pothole patterns if not surfaced immediately.",
+    "image": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&q=80&w=400",
+    "latitude": 40.7580,
+    "longitude": -73.9855,
+    "severity": "medium",
+    "category": "Crack",
+    "status": "Submitted",
+    "createdBy": "Mark Wilson",
+    "createdById": "u_3",
+    "createdAt": "2026-05-31T01:00:00Z",
+    "upvotes": 4,
+    "district": "Manhattan",
+    "roadName": "Broadway",
+    "upvotedBy": [],
+    "assignedTo": "",
+    "estimatedCompletionDate": "",
+    "timeline": [
+      { "status": "Submitted", "timestamp": "2026-05-31T01:00:00Z", "note": "Received initial submission." }
+    ]
+  }
+]

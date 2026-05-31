@@ -1,0 +1,239 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@keyframes moveBackground {
+  from {
+    background-position: 0% 0%;
+  }
+  to {
+    background-position: 0% -1000%;
+  }
+}
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  /* Overwrite the blue colors to represent elegant neutral zinc grey actions */
+  --color-blue-950: #09090b; /* Zinc 950 shadow */
+  --color-blue-900: #18181b; /* Zinc 900 */
+  --color-blue-800: #27272a; /* Zinc 800 borders */
+  --color-blue-700: #3f3f46; /* Zinc 700 action secondary */
+  --color-blue-600: #52525b; /* Core executive neutral grey clickable action color */
+  --color-blue-500: #71717a; /* Light charcoal grey indicators */
+  --color-blue-400: #a1a1aa; /* Soft steel focus */
+  --color-blue-300: #d4d4d8; 
+  --color-blue-200: #e4e4e7;
+  --color-blue-100: #f4f4f5;
+  --color-blue-50: #fafafa;
+
+  /* Overwrite the slate series to transform the whole app's canvas into gorgeous grey tones */
+  --color-slate-950: #0f0f10; /* Soft dark carbon background */
+  --color-slate-900: #1a1a1c; /* Refined charcoal container */
+  --color-slate-800: #29292c; /* High-spec subtle grey borders */
+  --color-slate-700: #3f3f43;
+  --color-slate-600: #55555a;
+  --color-slate-500: #78787f;
+  --color-slate-400: #9d9d13; /* adjusted text contrast */
+  --color-slate-400: #9e9ea4;
+  --color-slate-300: #bcbcbf;
+  --color-slate-200: #e2e2e4; /* Delicate separator lines */
+  --color-slate-100: #eef1f3;
+  --color-slate-50: #f9f9fa;  /* Polished crisp neutral-grey background */
+
+  /* Overwrite gold-amber warning values */
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-amber-400: #fbbf24;
+
+  /* Default brand overrides matching the design system update */
+  --color-brand-blue: #52525b;
+  --color-brand-cyan: #71717a;
+  --color-brand-green: #10b981;
+  --color-brand-orange: #f59e0b;
+  --color-brand-red: #ef4444;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-destructive-foreground: var(--destructive-foreground);
+}
+
+:root {
+  --background: oklch(0 0 0);
+  --foreground: oklch(1 0 0);
+  --card: oklch(0.1 0 0 / 0.1);
+  --card-foreground: oklch(1 0 0);
+  --popover: oklch(0 0 0 / 0.8);
+  --popover-foreground: oklch(1 0 0);
+  --primary: oklch(1 0 0);
+  --primary-foreground: oklch(0 0 0);
+  --secondary: oklch(0.65 0.25 25);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(1 0 0 / 0.5);
+  --muted-foreground: oklch(0.7 0 0);
+  --accent: oklch(0.65 0.25 25);
+  --accent-foreground: oklch(1 0 0);
+  --destructive: oklch(0.6 0.25 15);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(1 0 0 / 0.2);
+  --input: oklch(1 0 0 / 0.1);
+  --ring: oklch(1 0 0 / 0.3);
+  --chart-1: oklch(0.65 0.25 25);
+  --chart-2: oklch(0.8 0.15 85);
+  --chart-3: oklch(0.7 0.2 140);
+  --chart-4: oklch(0.7 0.2 240);
+  --chart-5: oklch(0.6 0.25 300);
+  --radius: 0.5rem;
+  --sidebar: oklch(0 0 0 / 0.9);
+  --sidebar-foreground: oklch(1 0 0);
+  --sidebar-primary: oklch(0.65 0.25 25);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.65 0.25 25);
+  --sidebar-accent-foreground: oklch(1 0 0);
+  --sidebar-border: oklch(1 0 0 / 0.2);
+  --sidebar-ring: oklch(1 0 0 / 0.3);
+  --font-geist-sans: "Inter", "Geist Sans", sans-serif;
+  --font-geist-mono: "JetBrains Mono", "Geist Mono", monospace;
+}
+
+.dark {
+  --background: oklch(0 0 0);
+  --foreground: oklch(1 0 0);
+  --card: oklch(0.1 0 0 / 0.1);
+  --card-foreground: oklch(1 0 0);
+  --popover: oklch(0 0 0 / 0.8);
+  --popover-foreground: oklch(1 0 0);
+  --primary: oklch(1 0 0);
+  --primary-foreground: oklch(0 0 0);
+  --secondary: oklch(0.65 0.25 25);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(1 0 0 / 0.5);
+  --muted-foreground: oklch(0.7 0 0);
+  --accent: oklch(0.65 0.25 25);
+  --accent-foreground: oklch(1 0 0);
+  --destructive: oklch(0.6 0.25 15);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(1 0 0 / 0.2);
+  --input: oklch(1 0 0 / 0.1);
+  --ring: oklch(1 0 0 / 0.3);
+  --chart-1: oklch(0.65 0.25 25);
+  --chart-2: oklch(0.8 0.15 85);
+  --chart-3: oklch(0.7 0.2 140);
+  --chart-4: oklch(0.7 0.2 240);
+  --chart-5: oklch(0.6 0.25 300);
+  --sidebar: oklch(0 0 0 / 0.9);
+  --sidebar-foreground: oklch(1 0 0);
+  --sidebar-primary: oklch(0.65 0.25 25);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.65 0.25 25);
+  --sidebar-accent-foreground: oklch(1 0 0);
+  --sidebar-border: oklch(1 0 0 / 0.2);
+  --sidebar-ring: oklch(1 0 0 / 0.3);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Swiss Minimal Structural Panel Classes adapted to Tally with Liquid Glass style and neutral grey accents */
+.glass-panel {
+  background: rgba(26, 26, 28, 0.45) !important; /* Elegant semi-transparent custom deep neutral grey */
+  backdrop-filter: blur(12px) saturate(100%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(100%) !important;
+  border: 1px solid rgba(43, 43, 46, 0.5) !important; /* Border matching dark grey system */
+  box-shadow: 0 8px 32px 0 rgba(10, 10, 12, 0.37), inset 1px 1px 2px rgba(255, 255, 255, 0.05) !important;
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.4) !important; /* Beautiful semi-transparent frosted white with neutral highlights */
+  backdrop-filter: blur(12px) saturate(105%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(105%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  box-shadow: 0 8px 32px 0 rgba(10, 10, 12, 0.05), inset 1px 1px 2px rgba(255, 255, 255, 0.2) !important;
+}
+
+.glass-card-hover {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: #71717a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Custom Scrollbar Styles (Crisp Neutral) */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0e12;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Leaflet map styles and overrides for dark environment integration */
+.leaflet-container {
+  background: #0a0b0e !important;
+  font-family: var(--font-sans) !important;
+}
+
+/* Precise dark-mode tiles adjustments */
+.dark-map-tiles {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #111216 !important;
+  color: #f4f4f5 !important;
+  border: 1px solid #1f212a !important;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4) !important;
+  border-radius: 8px !important;
+}
+
+.light .leaflet-popup-content-wrapper, .light .leaflet-popup-tip {
+  background: #ffffff !important;
+  color: #18181b !important;
+  border: 1px solid #e4e4e7 !important;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.06) !important;
+  border-radius: 8px !important;
+}
+
+.leaflet-popup-close-button {
+  color: #71717a !important;
+}
+
+.leaflet-bar {
+  border: 1px solid #1f212a !important;
+  border-radius: 6px !important;
+  overflow: hidden;
+}
+.leaflet-bar a {
+  background-color: #111216 !important;
+  color: #f4f4f5 !important;
+  border-bottom: 1px solid #1f212a !important;
+}
+.leaflet-bar a:hover {
+  background-color: #2563eb !important;
+}
+
+.light .leaflet-bar {
+  border: 1px solid #e4e4e7 !important;
+}
+.light .leaflet-bar a {
+  background-color: #ffffff !important;
+  color: #18181b !important;
+  border-bottom: 1px solid #e4e4e7 !important;
+}
+.light .leaflet-bar a:hover {
+  background-color: #f4f4f5 !important;
+}

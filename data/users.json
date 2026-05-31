@@ -1,0 +1,18 @@
+[
+  {
+    "id": "u_1",
+    "name": "Jane Doe (Citizen)",
+    "email": "citizen@roadwatch.org",
+    "password": "password",
+    "role": "Citizen",
+    "createdAt": "2026-05-01T12:00:00Z"
+  },
+  {
+    "id": "u_2",
+    "name": "Super Admin",
+    "email": "admin@roadwatch.org",
+    "password": "password",
+    "role": "Admin",
+    "createdAt": "2026-05-01T12:00:00Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "c_1",
+    "issueId": "iss_1",
+    "userId": "u_1",
+    "userName": "Jane Doe (Citizen)",
+    "comment": "Thanks for reporting. This blew my tire out yesterday too! Glad to see it is in progress.",
+    "createdAt": "2026-05-28T10:15:00Z"
+  },
+  {
+    "id": "c_2",
+    "issueId": "iss_1",
+    "userId": "u_2",
+    "userName": "Super Admin",
+    "comment": "Manhattan rapid crew has prepped the cold patching mix. Road crew is setting up traffic cones now.",
+    "createdAt": "2026-05-29T08:15:00Z"
+  },
+  {
+    "id": "c_3",
+    "issueId": "iss_2",
+    "userId": "u_1",
+    "userName": "Jane Doe (Citizen)",
+    "comment": "Confirming the light is back on. It is so much safer now!",
+    "createdAt": "2026-05-30T17:00:00Z"
+  }
+]
